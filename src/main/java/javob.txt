@@ -1,0 +1,23 @@
+5 - FunctionalInterface bu interfaceda bitta bodysi yoq bolgan abstract method
+Lamba expresison bu FunctionalInterfacega body yasash masalan:
+
+Predicate - bu ichida 1 abstract methodi bor bolgan interface
+
+agar Predicatega body yozmasdan ishlatisa hech narsa bolmaydi chunki uni ichida
+hech qanyday buyruq yozilmagan
+va uni uchiga buyruq yozish uchun LambaExpression syntaxidan foydalanib yoziladi:
+Prediacte<Integer> predicate = (Integer num ) -> num %2 == 0;
+
+
+6 - Stream API da
+Intermediate operation bu operation tugagandan keyin yana shu intermediate operationni
+ishlata olamiz
+
+Terminal operation esa bu boshqa qiymat qaytaradigan (Stream<> emas)
+
+
+7 - Annotations bu copilerga commit berib yuborish lekin bu commit copilerga tasir qiladi
+
+1.custom annotation
+2.meta annotation
+3.
